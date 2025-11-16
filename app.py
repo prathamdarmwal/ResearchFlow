@@ -17,9 +17,13 @@ def get_handlers():
 
 # ---------------- MAIN APP ----------------
 def main():
+
+
     st.set_page_config(page_title="Pinecone Research Manager", layout="wide")
 
     pinecone_handler , graph_flow = get_handlers()
+
+
 
     # Tabs
     tab1, tab2 = st.tabs(["Future Use", "Upload & Notes"])
